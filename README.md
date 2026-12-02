@@ -39,9 +39,11 @@ The test suite ran 37 tests, 36 passed and one optional real-AuPd-training check
 
 ## Optional training record
 
-The separate AuPd training archive adds `data/aupd_training.h5` and `references/aupd_reference.npz` into this same tree. Its file manifest is `optional_training_checksums.json`. Verify and run it only after extracting that archive:
+Download the [complete AuPd training set](https://github.com/hanyue980310/AuPd-WS2-ROI80/releases/download/aupd-training-v1/AuPd_training_optional_ROI80_20261202.zip) into the repository root. It includes all 15,000 selected CBED patterns and their corresponding ePIE phase patches in the same indexed HDF5 file, plus the full reference archive. Extract and verify from the repository root:
 
 ```sh
+unzip -j -o AuPd_training_optional_ROI80_20261202.zip '*/aupd_training.h5' -d data
+unzip -j -o AuPd_training_optional_ROI80_20261202.zip '*/aupd_reference.npz' -d references
 python scripts/verify_files.py --manifest optional_training_checksums.json
 python scripts/train.py --data data/aupd_training.h5 --output-dir runs/aupd-smoke --smoke
 ```
