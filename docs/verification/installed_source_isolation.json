@@ -1,0 +1,53 @@
+{
+  "candidate_version": "0.2.0",
+  "isolated_python": true,
+  "installed_module": "isolated_site_final/pspi/__init__.py",
+  "original_project_modules_imported": false,
+  "embedded_training_recipe_loaded": true,
+  "existing_dependencies_reused": true,
+  "fresh_dependencies_installed": false,
+  "partial_roi_inference": {
+    "checkpoint_sha256": "9150a6425ea1a9a80ba3d007ca02ef4bb83d8653d14df2ca2b07ce901e8ac63f",
+    "scan_shape": [
+      80,
+      80
+    ],
+    "frames_processed": 64,
+    "input_scan_completed": false,
+    "parent_full_scan_completed": false,
+    "full_scan_completed": false,
+    "parent_scan_shape": [
+      300,
+      300
+    ],
+    "scan_bounds_rc": [
+      0,
+      80,
+      220,
+      300
+    ],
+    "canvas_origin_yx": [
+      0,
+      880
+    ],
+    "batch_size": 32,
+    "output_shape": [
+      332,
+      332
+    ],
+    "elapsed_seconds": 0.46533237490803003,
+    "backend": "TensorFlow CPU",
+    "requested_threads": 6,
+    "threads": 6,
+    "reference_used_by_network": false,
+    "complex_test_probe_used_by_network": false,
+    "weight_updates": false,
+    "assembly": {
+      "stride": 4,
+      "patch_size": 16,
+      "patch_mean_removal": true,
+      "coverage_division": false,
+      "gaussian_sigma_canvas_pixels": 1.5
+    }
+  }
+}

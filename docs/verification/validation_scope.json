@@ -1,0 +1,35 @@
+{
+  "candidate_version": "0.2.0",
+  "core_scan": [
+    80,
+    80
+  ],
+  "core_frames": 6400,
+  "valid_local_bbox_yx": [
+    0,
+    314,
+    18,
+    332
+  ],
+  "roi_output_shape": [
+    332,
+    332
+  ],
+  "parent_origin_yx": [
+    0,
+    880
+  ],
+  "parent_full_field_recomputed_from_roi": false,
+  "roi_context_complete_interior_bitwise_matches_parent": true,
+  "full_extension_validation": "Original 0.1 full90k replay and eight analytical comparisons retained; not rerun from ROI",
+  "unit_tests": {
+    "ran": 37,
+    "passed": 36,
+    "optional_training_skipped": 1
+  },
+  "fresh_dependency_installation_tested": false,
+  "full_retraining_performed": false,
+  "publicly_released": false,
+  "isolated_source_installation_verified": true,
+  "export_io_failure_and_no_clobber_regressions_passed": true
+}

@@ -1,0 +1,14 @@
+{
+  "model_notebook.py": {
+    "sha256": "55896f5fb49fba660662262aba7ffd5013c344dee3ab488941dafea1c43283da",
+    "bytes": 19821
+  },
+  "run.py": {
+    "sha256": "40b93e5bd0ff1c6fbfd40cf58d9482b10f2d2fdac32bf1c0b5fae00e517f35f6",
+    "bytes": 6874
+  },
+  "final.weights.h5": {
+    "sha256": "9150a6425ea1a9a80ba3d007ca02ef4bb83d8653d14df2ca2b07ce901e8ac63f",
+    "bytes": 6939440
+  }
+}

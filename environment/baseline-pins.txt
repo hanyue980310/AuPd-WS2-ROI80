@@ -1,0 +1,8 @@
+# Separate tested baseline environment; Python 3.11
+numpy==1.26.4
+scipy==1.13.1
+h5py==3.16.0
+scikit-image==0.24.0
+py4DSTEM==0.14.18
+emdfile==0.0.16
+ncempy==1.11.1

@@ -1,0 +1,33 @@
+{
+  "selection_status": "recipe-reconstructed",
+  "source_positions": 160000,
+  "source_pairs": 15000,
+  "selection_seed": 42,
+  "additional_rotations": 4,
+  "rotation_degrees": [-180, 180],
+  "rotation_order": 1,
+  "rotation_mode": "reflect",
+  "target_slice": [23, 39],
+  "preprocess_batch_size": 32,
+  "pair_batch_size": 128,
+  "permutation_seed": 42,
+  "permutation_preceding_draw_population": 90000,
+  "permutation_preceding_draw_size": 5,
+  "batch_size": 32,
+  "epochs": 3,
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "loss": "mae",
+  "validation_split": 0.1,
+  "shuffle": true,
+  "reduce_lr_on_plateau": {
+    "factor": 0.2,
+    "patience": 3,
+    "min_lr": 0.000001
+  },
+  "early_stopping": {
+    "patience": 5,
+    "restore_best_weights": true
+  },
+  "smoke_pair_count": 7
+}

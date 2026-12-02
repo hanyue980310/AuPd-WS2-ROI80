@@ -1,0 +1,20 @@
+{
+  "candidate_version": "0.2.0",
+  "date": "2026-12-02",
+  "status": "local-author-review-candidate",
+  "default_test_scan_shape": [
+    80,
+    80
+  ],
+  "default_test_frames": 6400,
+  "code_repository_url": null,
+  "data_record_identifier": null,
+  "code_license": null,
+  "data_license": null,
+  "weights_license": null,
+  "publicly_released": false,
+  "local_roi_reproduction_validated": true,
+  "fresh_dependency_installation_validated": true,
+  "full_retraining_validated": false,
+  "training_description_reconciliation": "Methods and Fig. 1c describe the archived MAE and paired rotations."
+}

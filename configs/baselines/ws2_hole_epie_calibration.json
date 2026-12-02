@@ -1,0 +1,40 @@
+{
+  "polar_parameters": {
+    "C10": -61.270092214810965,
+    "C12": 12.488739584361495,
+    "phi12": 1.159201742577341,
+    "C21": 1115.7896042182733,
+    "phi21": 1.3833845270934593,
+    "C23": 1787.2887380648756,
+    "phi23": -0.6741225239116074,
+    "C30": 1285.0356400404305
+  },
+  "rotation_deg": 7.999999523162842,
+  "transpose": true,
+  "source": "dominant coherent mode fitted to saved ePIE pupil",
+  "dK_mrad_per_pixel": 2.0999999999999996,
+  "scan_step_A": 0.5,
+  "pupil_diagnostic": {
+    "df_nm": 0,
+    "raw": "Copy of PHYS_CL=165_C2=70_300x300_stp0p5A_t0p001s_DF0-5_fulldata_ProbeCenter.mat",
+    "coordinate_source": "measured CBED BF, provisional",
+    "center_yx": [
+      29.0,
+      31.0
+    ],
+    "radius_px": 9.0,
+    "dominant_coherent_power_inside_aperture": 0.8686392063273534,
+    "pupil_phase_residual_rad": 0.13003700852571332,
+    "fitted_polar_parameters": {
+      "C10": -61.270092214810965,
+      "C12": 12.488739584361495,
+      "phi12": 1.159201742577341,
+      "C21": 1115.7896042182733,
+      "phi21": 1.3833845270934593,
+      "C23": 1787.2887380648756,
+      "phi23": -0.6741225239116074,
+      "C30": 1285.0356400404305
+    },
+    "tilt_and_piston_removed_for_fit": true
+  }
+}

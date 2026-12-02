@@ -1,0 +1,19 @@
+{
+  "status": "recipe-reconstructed",
+  "source_scan_ids_shape": [
+    15000
+  ],
+  "source_scan_ids_sha256_int64_le": "9446890af663991596c136ec2fb14d85dcec209635f8dc57fec5cc28f4952ace",
+  "rotation_angles_shape": [
+    4,
+    15000
+  ],
+  "rotation_angles_sha256_float64_le": "6dcebdcb4da3cbff4d4f95c8ceba663e660a33f09ea51d83c0ec83e2ea1b8947",
+  "entry_order_shape": [
+    75000
+  ],
+  "entry_order_sha256_int64_le": "d420e7e83ac2ccfe3d8e8f7910d2d68ee6b23076cb343b63400790e58f17ed84",
+  "fit_entries": 67500,
+  "validation_entries": 7500,
+  "source_positions_in_both_fit_and_validation": 6161
+}

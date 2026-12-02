@@ -1,0 +1,42 @@
+{
+  "scan_shape": [
+    80,
+    80
+  ],
+  "parent_scan_shape": [
+    300,
+    300
+  ],
+  "scan_bounds_rc": [
+    0,
+    80,
+    220,
+    300
+  ],
+  "canvas_origin_yx": [
+    0,
+    880
+  ],
+  "canvas_shape": [
+    332,
+    332
+  ],
+  "valid_bbox_yx": [
+    0,
+    314,
+    18,
+    332
+  ],
+  "parent_canvas_shape": [
+    1212,
+    1212
+  ],
+  "stride": 4,
+  "patch_size": 16,
+  "gaussian_sigma": 1.5,
+  "gaussian_truncate": 4.0,
+  "evaluation_config": "ws2_hole_evaluation.json",
+  "comparison_scope": "context-complete interior only",
+  "index_convention": "zero-based half-open bounds",
+  "nominal_scan_step_A": 0.5
+}

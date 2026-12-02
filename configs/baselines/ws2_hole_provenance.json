@@ -1,0 +1,46 @@
+{
+  "bright_field_geometry": {
+    "source": "output/ws2_experimental/revision_figures/ws2/df05_geometry/geometry.json",
+    "sha256": "2db840f47aefc17af5fa92fde07a90870d3d718e78653af694f712b9f766252b"
+  },
+  "cbed_overlap_calibration": {
+    "source": "output/ws2_experimental/revision_figures/ws2/df05_standard_direct/calibration.json",
+    "sha256": "3a1909939677d32e514a5c2d5aaab88a0b25a459610ef65ea776e9647c5b20d8"
+  },
+  "epie_pupil_calibration": {
+    "source": "output/ws2_experimental/fig3_illustrator/df05_standard_direct/calibration.json",
+    "sha256": "c2466330c97f57e454d6c9e7cbe5a5af13b0a09559afa3d8258f6c2288ca6c3a"
+  },
+  "moments_archive": {
+    "source": "output/ws2_experimental/revision_figures/ws2/df05_fast_baselines.npz",
+    "sha256": "cb04abf160b0a39e8a0aea4b33254bd7665bfa2c9461f2540b92652bdbedaf7f"
+  },
+  "obf_cbed_archive": {
+    "source": "output/ws2_experimental/revision_figures/ws2/df05_probe_direct_100A_cbed_fit.npz",
+    "sha256": "475bdf43c2cff189dd9a808845f82756a3d989ed55e236792079c8db7986b276"
+  },
+  "obf_epie_archive": {
+    "source": "output/ws2_experimental/revision_figures/ws2/df05_probe_direct_100A.npz",
+    "sha256": "9333887f83a7c0f9a9275ebc990f8f1ad95a8854181227e8658fd0f236c790ec"
+  },
+  "native_comparison_archive": {
+    "source": "output/all_experimental_comparison/WS2_DF05/maps.npz",
+    "sha256": "22e5567df84c0ea4e7359de7459d737043deafb3ded45cceb627f883f59e110a"
+  },
+  "ssb_cbed_object_archive": {
+    "source": "output/ws2_experimental/revision_figures/ws2/df05_standard_direct/ssb_object.npy",
+    "sha256": "a3d0765e2ce9f2285a5a02ff7113ee570d5f440eccaaa084ba27652d3143e579"
+  },
+  "wdd_cbed_object_archive": {
+    "source": "output/ws2_experimental/revision_figures/ws2/df05_standard_direct/wdd_object.npy",
+    "sha256": "a75431a2856327eecf7209a216b7cb9242ffa13d1f400fbcce898a376ef88a10"
+  },
+  "ssb_epie_object_archive": {
+    "source": "output/ws2_experimental/fig3_illustrator/df05_standard_direct/ssb_object.npy",
+    "sha256": "9f0b229d79360e10b2cb34f9d6a6de1914ae05c1c1b473773f08a95b6ee848d8"
+  },
+  "wdd_epie_object_archive": {
+    "source": "output/ws2_experimental/fig3_illustrator/df05_standard_direct/wdd_object.npy",
+    "sha256": "9e55dcb3c3314b51ceb8cf24b7efbf4690f9dd0a67dc48d3708224072d47265f"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "replay": {
+    "bitwise_equal": true,
+    "max_abs_difference": 0.0,
+    "root_mean_square_difference": 0.0,
+    "atol": 0.0001,
+    "rtol": 0.0001,
+    "within_tolerance": true,
+    "comparison_scope": "context-complete interior only",
+    "valid_bbox_yx": [
+      0,
+      314,
+      18,
+      332
+    ],
+    "canvas_origin_yx": [
+      0,
+      880
+    ]
+  },
+  "reference_agreement": {
+    "SSIM": 0.7574971255720346,
+    "Pearson": 0.7829627419660204
+  },
+  "evaluation_scope": "Fixed archived display ROI; independently normalized copies for descriptive ePIE agreement, not independent GT or radian accuracy",
+  "registration_refitted": false,
+  "roi_xy_width": [
+    1006,
+    56,
+    200
+  ],
+  "AI_transform": {
+    "dy": -5.75,
+    "dx": 2.75,
+    "polarity": 1,
+    "archived_SSIM": 0.7574971255720346
+  }
+}

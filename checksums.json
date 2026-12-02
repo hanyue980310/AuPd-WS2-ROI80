@@ -1,0 +1,506 @@
+{
+  "schema_version": 1,
+  "algorithm": "sha256",
+  "candidate_version": "0.2.0",
+  "scope": "core code/model plus ROI data; optional training manifest is not recursively required",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 131,
+      "sha256": "946289cf216534e57bf9b8aab4751e616c0719db29a3ff02d605676db4f79a29",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "LICENSE_STATUS.md",
+      "bytes": 1060,
+      "sha256": "70c0a5aaeeaab86f0913c42620886598ac4033ff9e63ed811ad67e8ea56ebe22",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6398,
+      "sha256": "e74a009ddd6543702bc8b2f440a5d537046d0ba79aee9801e6e965b21887b4b2",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "RELEASE_STATUS.json",
+      "bytes": 601,
+      "sha256": "e1a34aac206a095115cc28407c21bd65708a046fad212591e1c0d0ffbbbc728c",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "baselines/__init__.py",
+      "bytes": 77,
+      "sha256": "6afdafe7e09245801a8871633f30a0a141b956153df4a3c87267c311a8ec492d",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "baselines/direct.py",
+      "bytes": 7026,
+      "sha256": "ec546ea791456c29a3df30a1aa6a2c1c4581338bd095db43d224dccc092c2680",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "baselines/moments.py",
+      "bytes": 3150,
+      "sha256": "b1e479fcaf3a453993441c9be9cfd3f6622762af7e5dd011efc064ace41910e4",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "baselines/obf.py",
+      "bytes": 5511,
+      "sha256": "f199885095744ebae3e7fe3cc029abff853d81e2773ea2efbdde4eeabc778155",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "baselines/py4dstem_0_14_18_memory.patch",
+      "bytes": 3344,
+      "sha256": "ac53f4846685dedd3044a83ccf36cd2d0b8a26b9b0d085f5ab8b80e6baa2c6e3",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "baselines/py4dstem_patch_notice.md",
+      "bytes": 1084,
+      "sha256": "ec0d1a624926af0b76d181502d8e204447410367f72ffb9feb17904a80798f83",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "checkpoints/aupd_experimental.weights.h5",
+      "bytes": 6939440,
+      "sha256": "9150a6425ea1a9a80ba3d007ca02ef4bb83d8653d14df2ca2b07ce901e8ac63f",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "configs/aupd_training.json",
+      "bytes": 792,
+      "sha256": "01b1352ddaca921551939a5fc624427c929f3be6801aabb2e4f57db9d73a22f2",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "configs/baselines/ws2_hole.json",
+      "bytes": 1549,
+      "sha256": "802f2d17de695c3466090dbdcd2ca4f038bb79b3b1e52172c36b9995861462be",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "configs/baselines/ws2_hole_bf_geometry.json",
+      "bytes": 423,
+      "sha256": "2db840f47aefc17af5fa92fde07a90870d3d718e78653af694f712b9f766252b",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "configs/baselines/ws2_hole_cbed_calibration.json",
+      "bytes": 1005,
+      "sha256": "3a1909939677d32e514a5c2d5aaab88a0b25a459610ef65ea776e9647c5b20d8",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "configs/baselines/ws2_hole_epie_calibration.json",
+      "bytes": 1216,
+      "sha256": "c2466330c97f57e454d6c9e7cbe5a5af13b0a09559afa3d8258f6c2288ca6c3a",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "configs/baselines/ws2_hole_provenance.json",
+      "bytes": 2281,
+      "sha256": "ceaf57ae2230c55d38fc85725878a2c053c1a8d1397719647b226977bc3bd44e",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "configs/ws2_hole_evaluation.json",
+      "bytes": 1379,
+      "sha256": "041da9aaf98024f4f71c41e4d3b1d79fc53127b952453865bba2b546c4fcf655",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "configs/ws2_hole_inference.json",
+      "bytes": 772,
+      "sha256": "b711a477672339ab71f1322aa8bd1f3e7f4953542b657defe9bab539bcdd055d",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "configs/ws2_roi80.json",
+      "bytes": 620,
+      "sha256": "e22b8714167d952658726c2bdc8278fdd17e94535f9c989f6929aef41fa8f301",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 555,
+      "sha256": "e4967f37ce49a189dfede361c5cbb6f24571f76cda041519d38216fbb3961e26",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "data/provenance.json",
+      "bytes": 2616,
+      "sha256": "37d6d4dcfba30d97977e3cd2f0226751982331ea14d4063138e406b3ab7b5d52",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "data/ws2_hole_roi80.h5",
+      "bytes": 44893130,
+      "sha256": "914507258b9216e61d0821d56248e5bf081c1bd596a477ad967ea8e009428234",
+      "archive_tier": "data"
+    },
+    {
+      "path": "data_manifest.json",
+      "bytes": 1540,
+      "sha256": "ab8c82449a0a83c88ed93b9e43c5c1a1cd0aa83d2e448dd99e211f473785af99",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/archived_code_fingerprints.json",
+      "bytes": 384,
+      "sha256": "f04594a0801b2b4cfddb12077656eb7b0ae5d74745fe5365a70abe656bcaf090",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/baseline_conditions.md",
+      "bytes": 9331,
+      "sha256": "673657306e5b6ccddd19dbca7a865fee1d49f4211f0107f67f48af1f1d30bc8f",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/data_dictionary.md",
+      "bytes": 2446,
+      "sha256": "580806071f4b221b34526ad22a9f20313fd6a173ff04b2399c1f514028825e18",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/provenance.md",
+      "bytes": 1335,
+      "sha256": "b2c8021493762c9c25d0c4b0efd17cf7ead456756d0eef1b45e83a4603df0665",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/roi80.md",
+      "bytes": 3436,
+      "sha256": "81839158d06b5ac0489c3c5aead2be4185fe2444110eec23ad0e335f2e976d9a",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/roi80_location.png",
+      "bytes": 2155625,
+      "sha256": "74381810d16518159e6d8e7637ac339559765143fa8d03d81ce373bf91f3a5d6",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/training_recipe.md",
+      "bytes": 3896,
+      "sha256": "1374801eb2d6c664d35c3e7163f8b7f7e7b9b17a8b792e6272f42649d765ecda",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/verification/README.md",
+      "bytes": 1324,
+      "sha256": "00767f575e7683da4d1038eb66802cf9fbdb2577adf95ed6078a4044cc46691e",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/verification/full_extension_baseline_native_comparison.json",
+      "bytes": 1344,
+      "sha256": "f7e3894e3915fc8f00b2ad15df62285cf7c4c9b0d1a04e7cc3f13eeb53061d1b",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/verification/full_extension_training_recipe_identity.json",
+      "bytes": 596,
+      "sha256": "3df325bcbf2c23c79fd3a9991d5be389f97bb024f742eab10c5f27269c910446",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/verification/installed_source_isolation.json",
+      "bytes": 1273,
+      "sha256": "473e2a12564177110e94deab9300fec8804e6abd10aa9afc1450ec0d3e27efeb",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/verification/roi80_evaluation.json",
+      "bytes": 823,
+      "sha256": "feafa43a0d0cfb888198e18f7ee6cfa44257b782bdb52e0684df2c9bc572c648",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/verification/roi80_inference.json",
+      "bytes": 864,
+      "sha256": "5f241b1d33a3765363e548d9164ed400392753f02b7f3e5dce05625c15aaafc1",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/verification/roi80_lossless_export.json",
+      "bytes": 517,
+      "sha256": "f6f6b7862813ba8d99c80e92fce226c872821b2ea11bdc7e58a9cfe3fc152047",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "docs/verification/validation_scope.json",
+      "bytes": 807,
+      "sha256": "da96f40bf63e78b924e7e353a95d5a5415b9dd2f02219c3030be3dd939de2637",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "environment/baseline-pins.txt",
+      "bytes": 163,
+      "sha256": "176704086eaa7f28cb991b74e9a975e10f1e3886ff2c08373e55a2a8aaa06730",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "environment/inference-pins.txt",
+      "bytes": 162,
+      "sha256": "623b5f85daa832fe597fd97b69bc0925a8d8114b1c3f0a058268497a82890e14",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "environment/inference-runtime.json",
+      "bytes": 323,
+      "sha256": "32eb5e96d507e262647e3d7ed5eb2bbc64957e95828a35b853add3f1005d22d5",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "expected/crop_registration.csv",
+      "bytes": 558,
+      "sha256": "3661c331c9d7cc6b50cc5579f3df2dc337dff44a7fbf0c89a827a994b8c0450e",
+      "archive_tier": "data"
+    },
+    {
+      "path": "expected/ws2_hole_aligned_crops.npz",
+      "bytes": 2893463,
+      "sha256": "1a2ef7303778a6197d9fc7fc1bf44d83816fd7a84fe4057224bcc15fbfee8377",
+      "archive_tier": "data"
+    },
+    {
+      "path": "expected/ws2_hole_outputs.npz",
+      "bytes": 13514699,
+      "sha256": "22e5567df84c0ea4e7359de7459d737043deafb3ded45cceb627f883f59e110a",
+      "archive_tier": "data"
+    },
+    {
+      "path": "optional_training_checksums.json",
+      "bytes": 506,
+      "sha256": "61f23d1fb5f2ef8dc15d6cc425baf5d9b596370b1409191895445c6363910afc",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 580,
+      "sha256": "85d9921879a83f8b54698cf2751cfc12db8e9b02ad7c1db5461c9837d80b9754",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "references/ws2_reference.npz",
+      "bytes": 2574068,
+      "sha256": "f5bd041abaa7ec7b41bc3766a282b201571ab2d430a98597ca62ccd6a15be5d9",
+      "archive_tier": "data"
+    },
+    {
+      "path": "scripts/evaluate.py",
+      "bytes": 1108,
+      "sha256": "913ddfbaf5058c18f0eaced3343eb73355b2782509cb9edbec9c1bb1f3cb996c",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "scripts/evaluate_baselines.py",
+      "bytes": 875,
+      "sha256": "ca43b622b7c309aa799ac7b1c707077116cdc809c04c5625876feea084cd8eb4",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "scripts/prepare_data.py",
+      "bytes": 6398,
+      "sha256": "54b8064adb32f1cd527743bf975fc402b51a7f2e7dfc35939cb3e100dbaeb608",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "scripts/prepare_roi80.py",
+      "bytes": 616,
+      "sha256": "8a8b7b450cb4ae2d16680df37a29c36a0b16538535acb20d41537775a276e573",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "scripts/reproduce_ws2.py",
+      "bytes": 989,
+      "sha256": "398d24da925506eb712d678e71e99916e95949e7adcdd38092b3f340394e7bbb",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "scripts/run_baselines.py",
+      "bytes": 9688,
+      "sha256": "93c1a9b936176a955c3c4b9c4c0071eef27be5bff7f753f5c9294efacb00ee54",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "scripts/run_tests.py",
+      "bytes": 652,
+      "sha256": "5a5c09ec9897d8845d9301756ba4e2c5a1d122649d83a59d751c49668d10f7db",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "scripts/train.py",
+      "bytes": 1273,
+      "sha256": "9cc3c829b48d608626ed864b0b411c329c7cc5bcf8bc749ac891a9df6eff04f5",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "scripts/verify_files.py",
+      "bytes": 581,
+      "sha256": "8d0b6fce4a3eaf5d2868edfd51a2cce74e41bb96da0e0ac014d8e1b57d19d117",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "src/pspi/__init__.py",
+      "bytes": 92,
+      "sha256": "e2b14951cdea8d417d4cfecf3c2fc10adaf05981f8c5859464242f0dbb6cf669",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "src/pspi/assembly.py",
+      "bytes": 1926,
+      "sha256": "72386a364704c103b738172bb39eba3dfd573700ac419d67521cf3a366d8216f",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "src/pspi/baseline_evaluation.py",
+      "bytes": 1521,
+      "sha256": "fe5e5c95aef747c93386c81de94f07a4b9ddabfd714d2aa58eb01b51a0ba2934",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "src/pspi/data.py",
+      "bytes": 4610,
+      "sha256": "64c4ad0fad24f97215ccf9340c0abf46c10ef0eefe354cb61bc73172707f74ea",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "src/pspi/evaluation.py",
+      "bytes": 5914,
+      "sha256": "004fa0d2676eb651722bd696eb711c16f5da3d8692bf5198ae818749a67dc7b0",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "src/pspi/inference.py",
+      "bytes": 4124,
+      "sha256": "919d528c9ee566265b0e496df4513c78f18c75609d0dcefd0a703d574938b988",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "src/pspi/integrity.py",
+      "bytes": 1102,
+      "sha256": "123d9b239acb9bf1de6a108e8ecfbcf8fe3965d2dbc31666714c42dde1a87c92",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "src/pspi/model.py",
+      "bytes": 13830,
+      "sha256": "98714d167a0fd3620abbde3afca2ecc9d04f732b65a875403562662897216828",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "src/pspi/preprocessing.py",
+      "bytes": 1124,
+      "sha256": "30eece0dbc70943e7db36953037b7fbaaebb3af7f8d221dc8623478f5f2542a7",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "src/pspi/resources/aupd_training.json",
+      "bytes": 792,
+      "sha256": "01b1352ddaca921551939a5fc624427c929f3be6801aabb2e4f57db9d73a22f2",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "src/pspi/roi_export.py",
+      "bytes": 3029,
+      "sha256": "c2fcb41672b0c8e9c189a3df0209655039c87bc8a3ebc582954776943edad5c5",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "src/pspi/training.py",
+      "bytes": 6767,
+      "sha256": "c868a37088a70e8bfad9419631f7afe82ebc7e82a81319dc514fa6b6737544c2",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "tests/test_baseline_evaluation.py",
+      "bytes": 1437,
+      "sha256": "b21343f1c84db2e7fd184eabf13d373582bedea085e3fec28da226073094616f",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "tests/test_baselines.py",
+      "bytes": 4078,
+      "sha256": "0475a77299b5c92c97efd5c5869a35051874e1da184923141f6e741f5f99dca4",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "tests/test_core.py",
+      "bytes": 2802,
+      "sha256": "e35f176f60c6dc330335e6bb7425507a49a295bd62a1c3bfd85524bf8f187909",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "tests/test_evaluation.py",
+      "bytes": 1153,
+      "sha256": "7f73ca425ba4d95c1d107f5d576fcb37f19488108eddc5ec11d4a5ea456053a5",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "tests/test_integrity.py",
+      "bytes": 1137,
+      "sha256": "a335432b53f4f9fb95ed4d4f57a64103120c1b26f8a3bdd3f82f89818a5669fe",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "tests/test_model_training.py",
+      "bytes": 4270,
+      "sha256": "cd7218abda144e72fa6157d0f1b3041eb6d7fa7344ea4e977052b645ab6a4d5b",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "tests/test_reporting.py",
+      "bytes": 723,
+      "sha256": "af0d26e75579963d96b1124802226a3f4479dc39d05867d734b7c60bc5f35455",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "tests/test_review_guards.py",
+      "bytes": 1426,
+      "sha256": "dd87d87df2445dd1dc3b87211f7bfd957c4aa8ee1e150c445028706fdeaa7769",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "tests/test_roi80.py",
+      "bytes": 3963,
+      "sha256": "baf62ac97e5897416eb5e35d510a41ff2ddbd6d2614850b689f7bdd266d28bb0",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "tests/test_roi_export.py",
+      "bytes": 4163,
+      "sha256": "061349ba18c423ab3f0035b1a64048b08ab6c5f1eb923318139db5d4986ffa56",
+      "archive_tier": "code_model"
+    },
+    {
+      "path": "data/ws2_hole_roi80.h5.part1",
+      "archive_tier": "repository",
+      "bytes": 16777216,
+      "sha256": "733285ff1a05b336f801e12aee8b55dc6f2ad3585fe8e2122b6d125545f0251b"
+    },
+    {
+      "path": "data/ws2_hole_roi80.h5.part2",
+      "archive_tier": "repository",
+      "bytes": 16777216,
+      "sha256": "10939c33d5f7755ff3eddd5f0214053ef2c9d2661918fac6fb18e085a99ad612"
+    },
+    {
+      "path": "data/ws2_hole_roi80.h5.part3",
+      "archive_tier": "repository",
+      "bytes": 11338698,
+      "sha256": "69dd1057a999f347e739eb00b646e8cc6a940b93c14b67a517fdac4289a597e9"
+    },
+    {
+      "path": "scripts/restore_roi80.py",
+      "archive_tier": "repository",
+      "bytes": 1120,
+      "sha256": "e12d3a8dae3abd030341411916eb336b37a9e46ee1b5dcc24b8a89f2164ab476"
+    }
+  ]
+}

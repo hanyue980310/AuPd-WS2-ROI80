@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "algorithm": "sha256",
+  "candidate_version": "0.2.0",
+  "scope": "Optional AuPd training record; not required for core inference",
+  "files": [
+    {
+      "path": "data/aupd_training.h5",
+      "bytes": 480275798,
+      "sha256": "023c322ba3feef7ab63e7a3e6e6dd04b8130b78da6483f00ed9a8db8c94d9031"
+    },
+    {
+      "path": "references/aupd_reference.npz",
+      "bytes": 24057615,
+      "sha256": "9129892deefaf5f2ea61560ad2614b1f99b48c7b0a23298f6e1363a21a86eaaa"
+    }
+  ]
+}

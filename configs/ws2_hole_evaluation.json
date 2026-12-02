@@ -1,0 +1,67 @@
+{
+  "source": "Archived WS2_DF05 comparison ROI and fitted display transforms; frozen for reproduction, not blind ROI selection",
+  "display_grid_size": 1212,
+  "roi_xy_width": [
+    1006,
+    56,
+    200
+  ],
+  "replay_atol": 0.0001,
+  "replay_rtol": 0.0001,
+  "transforms": {
+    "AI": {
+      "dy": -5.75,
+      "dx": 2.75,
+      "polarity": 1,
+      "archived_SSIM": 0.7574971255720346
+    },
+    "iCoM": {
+      "dy": 0.25,
+      "dx": -1.75,
+      "polarity": 1,
+      "archived_SSIM": 0.2648658104864983
+    },
+    "iDPC": {
+      "dy": -0.25,
+      "dx": -2.5,
+      "polarity": 1,
+      "archived_SSIM": 0.4442005793468819
+    },
+    "OBF_CB": {
+      "dy": -0.75,
+      "dx": -0.75,
+      "polarity": 1,
+      "archived_SSIM": 0.7798295727982322
+    },
+    "OBF_EP": {
+      "dy": 0.25,
+      "dx": 0.0,
+      "polarity": 1,
+      "archived_SSIM": 0.8012601807379647
+    },
+    "SSB_CB": {
+      "dy": -1.0,
+      "dx": -2.75,
+      "polarity": 1,
+      "archived_SSIM": 0.805327581907993
+    },
+    "SSB_EP": {
+      "dy": -1.5,
+      "dx": -2.25,
+      "polarity": 1,
+      "archived_SSIM": 0.8018899904672364
+    },
+    "WDD_CB": {
+      "dy": -1.25,
+      "dx": -2.0,
+      "polarity": 1,
+      "archived_SSIM": 0.8116023626278888
+    },
+    "WDD_EP": {
+      "dy": -1.75,
+      "dx": -1.75,
+      "polarity": 1,
+      "archived_SSIM": 0.797758412850714
+    }
+  }
+}

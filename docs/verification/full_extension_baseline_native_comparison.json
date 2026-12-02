@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "atol": 1e-06,
+  "rtol": 1e-05,
+  "alignment_or_scale_fitted": false,
+  "native_maps": {
+    "iCoM": {
+      "passed": true,
+      "bitwise_equal": true,
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "relative_l2": 0.0
+    },
+    "iDPC": {
+      "passed": true,
+      "bitwise_equal": true,
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "relative_l2": 0.0
+    },
+    "OBF_CB": {
+      "passed": true,
+      "bitwise_equal": true,
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "relative_l2": 0.0
+    },
+    "OBF_EP": {
+      "passed": true,
+      "bitwise_equal": true,
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "relative_l2": 0.0
+    },
+    "SSB_CB": {
+      "passed": true,
+      "bitwise_equal": false,
+      "max_abs": 3.7279377973487016e-08,
+      "rmse": 9.262127773558669e-09,
+      "relative_l2": 5.4146929208751835e-08
+    },
+    "SSB_EP": {
+      "passed": true,
+      "bitwise_equal": false,
+      "max_abs": 4.307513373769112e-10,
+      "rmse": 1.0500292692207195e-10,
+      "relative_l2": 7.18509529399188e-10
+    },
+    "WDD_CB": {
+      "passed": true,
+      "bitwise_equal": true,
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "relative_l2": 0.0
+    },
+    "WDD_EP": {
+      "passed": true,
+      "bitwise_equal": true,
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "relative_l2": 0.0
+    }
+  }
+}

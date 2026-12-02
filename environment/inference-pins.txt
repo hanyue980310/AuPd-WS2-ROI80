@@ -1,0 +1,7 @@
+# Tested top-level dependency pins; Python 3.11, Apple Silicon CPU
+numpy==1.26.4
+scipy==1.17.1
+h5py==3.16.0
+tensorflow==2.16.2
+keras==3.15.1
+scikit-image==0.26.0

@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "candidate_version": "0.2.0",
+  "scope": "80x80 WS2 core input plus full-field comparison arrays",
+  "public_identifier": null,
+  "licence": null,
+  "core_records": [
+    {
+      "path": "data/ws2_hole_roi80.h5",
+      "bytes": 44893130,
+      "sha256": "914507258b9216e61d0821d56248e5bf081c1bd596a477ad967ea8e009428234"
+    },
+    {
+      "path": "expected/crop_registration.csv",
+      "bytes": 558,
+      "sha256": "3661c331c9d7cc6b50cc5579f3df2dc337dff44a7fbf0c89a827a994b8c0450e"
+    },
+    {
+      "path": "expected/ws2_hole_aligned_crops.npz",
+      "bytes": 2893463,
+      "sha256": "1a2ef7303778a6197d9fc7fc1bf44d83816fd7a84fe4057224bcc15fbfee8377"
+    },
+    {
+      "path": "expected/ws2_hole_outputs.npz",
+      "bytes": 13514699,
+      "sha256": "22e5567df84c0ea4e7359de7459d737043deafb3ded45cceb627f883f59e110a"
+    },
+    {
+      "path": "references/ws2_reference.npz",
+      "bytes": 2574068,
+      "sha256": "f5bd041abaa7ec7b41bc3766a282b201571ab2d430a98597ca62ccd6a15be5d9"
+    }
+  ],
+  "provenance": "data/provenance.json",
+  "selected_frames": 6400,
+  "scan_bounds_rc": [
+    0,
+    80,
+    220,
+    300
+  ],
+  "input_has_extra_diffraction_halo": false,
+  "full_phase_maps_role": "archived full-scan comparison, not regenerated from6400frames",
+  "optional_training_manifest": "optional_training_checksums.json",
+  "full_scan_extension": "original separate0.1 reproduction bundle",
+  "attribution": "Prof. Chen and collaborating experimental team supplied experimental data/ePIE references"
+}

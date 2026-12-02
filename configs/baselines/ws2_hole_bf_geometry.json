@@ -1,0 +1,23 @@
+{
+  "bf_disk_center_yx_px": [
+    29.0,
+    31.0
+  ],
+  "bf_disk_radius_px": 9.0,
+  "mean_com_center_yx_px": [
+    29.948638589431123,
+    31.804339082107962
+  ],
+  "qr_rotation_candidate_deg_mod180": 63.40951030326886,
+  "curl_rms_unrotated": 0.03191116795348232,
+  "curl_rms_rotated": 0.027679646126878538,
+  "scan_shape": [
+    300,
+    300
+  ],
+  "detector_shape": [
+    63,
+    63
+  ],
+  "negative_values_clipped": 0
+}

@@ -1,0 +1,22 @@
+{
+  "frames": 6400,
+  "scan_shape": [
+    80,
+    80
+  ],
+  "scan_bounds_rc": [
+    0,
+    80,
+    220,
+    300
+  ],
+  "parent_scan_shape": [
+    300,
+    300
+  ],
+  "source_basename": "Copy of PHYS_CL=165_C2=70_300x300_stp0p5A_t0p001s_DF0-5_fulldata_ProbeCenter.mat",
+  "parent_input_sha256": "5170587f3c554ac7fe34f17408b57730020382159b69bf20c688847cc061a9f5",
+  "output_sha256": "914507258b9216e61d0821d56248e5bf081c1bd596a477ad967ea8e009428234",
+  "output_bytes": 44893130,
+  "lossless_roundtrip_verified": true
+}

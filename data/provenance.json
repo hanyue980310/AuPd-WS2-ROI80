@@ -1,0 +1,60 @@
+{
+  "schema_version": 2,
+  "candidate_version": "0.2.0",
+  "core_test": {
+    "frames": 6400,
+    "scan_shape": [
+      80,
+      80
+    ],
+    "scan_bounds_rc": [
+      0,
+      80,
+      220,
+      300
+    ],
+    "parent_scan_shape": [
+      300,
+      300
+    ],
+    "source_basename": "Copy of PHYS_CL=165_C2=70_300x300_stp0p5A_t0p001s_DF0-5_fulldata_ProbeCenter.mat",
+    "parent_input_sha256": "5170587f3c554ac7fe34f17408b57730020382159b69bf20c688847cc061a9f5",
+    "output_sha256": "914507258b9216e61d0821d56248e5bf081c1bd596a477ad967ea8e009428234",
+    "output_bytes": 44893130,
+    "lossless_roundtrip_verified": true,
+    "output": "data/ws2_hole_roi80.h5",
+    "index_convention": "zero-based half-open parent scan bounds"
+  },
+  "original_source_datasets": [
+    {
+      "dataset": "aupd",
+      "source_basename": "AuPd_CL=165_C2=70_400x400_stp0p5A_t220us_DFn30_HS_fullCCD_fulldata_ProbeCenter.mat",
+      "source_bytes": 10650302341,
+      "output": "data/aupd_training.h5",
+      "output_bytes": 480275798,
+      "output_sha256": "023c322ba3feef7ab63e7a3e6e6dd04b8130b78da6483f00ed9a8db8c94d9031",
+      "logical_array_sha256": {
+        "data_k": "2f54e0439bbc4fbe02a2f342268b7bf889d6f0b3773fabb5fc0b6680df765979",
+        "teacher_phase": "0c52a03768f73ecf950e00f7f6f3e305c68e0bc6d0613edc26b6b7421acbd5b6"
+      },
+      "source_sha256": "4eaeddb5c861dca5b32ea41f4d1c976771ad1f692be03bdbc4b0c05d1a3bbbd7"
+    },
+    {
+      "dataset": "ws2",
+      "source_basename": "Copy of PHYS_CL=165_C2=70_300x300_stp0p5A_t0p001s_DF0-5_fulldata_ProbeCenter.mat",
+      "source_bytes": 6291135982,
+      "output": "data/ws2_hole.h5",
+      "output_bytes": 643344666,
+      "output_sha256": "5170587f3c554ac7fe34f17408b57730020382159b69bf20c688847cc061a9f5",
+      "logical_array_sha256": {
+        "data_k": "6631d0815fc8939434a514c084e97f169551d69bde147c0db885a54af52eb237"
+      },
+      "source_sha256": "2607bad16a4e8d659e15cb74114f3792001cd58aa42660f47bb2e2a309c01382"
+    }
+  ],
+  "training_data_scope": "Optional 15000 AuPd pair record, not needed by frozen WS2 inference",
+  "full_scan_data_scope": "Original 300x300 WS2 input retained in the separate full-scan extension",
+  "original_full_field_arrays": "expected/ws2_hole_outputs.npz contains archived full AI/ePIE and baseline arrays; they are comparison assets, not computed from the 80x80 input",
+  "experimental_data_and_epie_references": "Provided by Prof. Chen and the collaborating experimental team; final licences/credit confirmation pending",
+  "indices_provenance": "WS2 exact parent scan indices; optional AuPd IDs recipe-reconstructed"
+}

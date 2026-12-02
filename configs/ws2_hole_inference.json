@@ -1,0 +1,35 @@
+{
+  "checkpoint_sha256": "9150a6425ea1a9a80ba3d007ca02ef4bb83d8653d14df2ca2b07ce901e8ac63f",
+  "scan_shape": [
+    300,
+    300
+  ],
+  "stored_diffraction_shape": [
+    63,
+    63
+  ],
+  "input_shape": [
+    32,
+    32,
+    2
+  ],
+  "target_shape": [
+    16,
+    16
+  ],
+  "intensity_percentile": 93,
+  "detector_crop": [
+    15,
+    47
+  ],
+  "channel_normalization": "independent Z score",
+  "patch_mean_removal": true,
+  "overlap": "sum, without coverage division",
+  "stride": 4,
+  "post_orientation_gaussian_sigma": 1.5,
+  "nominal_scan_step_angstrom": 0.5,
+  "output_unit": "arbitrary structural-phase units",
+  "batch_size": 32,
+  "threads": 6,
+  "configuration_role": "Pinned protocol metadata; executable implementation in pspi preprocessing/assembly/inference"
+}

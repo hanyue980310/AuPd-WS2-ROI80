@@ -1,0 +1,60 @@
+--- a/process/phase/direct_ptychography.py
++++ b/process/phase/direct_ptychography.py
+@@ -554 +554,17 @@
+-        self._intensities = copy_to_device(self._intensities, storage)
++        # LATENCY_BOUNDED_TRANSFER: keep pageable/pinned transfer buffers small.
++        if getattr(self, "_latency_scratch_dir", None) and storage == "gpu":
++            _bounded = xp_storage.empty(self._intensities.shape, dtype=xp_storage.float32)
++            for _start in range(0, self._intensities.shape[0], 8):
++                _bounded[_start:_start+8] = xp_storage.asarray(self._intensities[_start:_start+8])
++            self._intensities = _bounded
++            del _bounded
++        else:
++            self._intensities = copy_to_device(self._intensities, storage)
++        # LATENCY_RELEASE_WORK: flush dirty normalization and release its mapped pages.
++        _work = getattr(self, "_latency_work_array", None)
++        if _work is not None:
++            _work.flush()
++            import mmap as _latency_work_mmap
++            if hasattr(_work._mmap, "madvise"):
++                _work._mmap.madvise(_latency_work_mmap.MADV_DONTNEED)
++        del _work
+@@ -561,4 +577,11 @@
+-            self._intensities_FFT = xp_storage.empty(
+-                self._intensities_shape + self._grid_scan_shape,
+-                dtype=xp_storage.complex64,
+-            )
++            # LATENCY_DISK_FFT: CPU FFT storage is a full-size disk-backed array.
++            if getattr(self, "_latency_scratch_dir", None) and storage == "cpu":
++                self._intensities_FFT = np.memmap(
++                    self._latency_scratch_dir + "/scan_fft.c64", mode="w+", dtype=np.complex64,
++                    shape=self._intensities_shape + self._grid_scan_shape,
++                )
++            else:
++                self._intensities_FFT = xp_storage.empty(
++                    self._intensities_shape + self._grid_scan_shape,
++                    dtype=xp_storage.complex64,
++                )
+@@ -571,0 +595,11 @@
++                # LATENCY_FLUSH_FFT: allow file-backed FFT pages to be reclaimed.
++                if getattr(self, "_latency_scratch_dir", None) and storage == "cpu":
++                    self._intensities_FFT.flush()
++                    import mmap as _latency_mmap
++                    if hasattr(self._intensities_FFT._mmap, "madvise"):
++                        self._intensities_FFT._mmap.madvise(_latency_mmap.MADV_DONTNEED)
++                    # LATENCY_RELEASE_WORK_CPU: detector-plane FFT accesses the full input mapping.
++                    _work = getattr(self, "_latency_work_array", None)
++                    if _work is not None and hasattr(_work._mmap, "madvise"):
++                        _work._mmap.madvise(_latency_mmap.MADV_DONTNEED)
++                    del _work
+@@ -628,3 +662,7 @@
+-        trotter_intensities = (
+-            (self._intensities_FFT * self._intensities_FFT.conj()).sum((-1, -2)).real
+-        )
++        # Bound the temporary allocation without changing per-trotter arithmetic.
++        fft = self._intensities_FFT
++        trotter_intensities = xp_storage.empty(fft.shape[:2], dtype=fft.real.dtype)
++        for start in range(0, fft.shape[0], 8):
++            sl = slice(start, start + 8)
++            batch = fft[sl]
++            trotter_intensities[sl] = (batch * batch.conj()).sum((-1, -2)).real
