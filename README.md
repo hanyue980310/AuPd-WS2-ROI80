@@ -1,8 +1,8 @@
 # AuPd-to-WS₂: 80 × 80 hole-region reproduction
 
-This author-review candidate reconstructs the WS₂ nanopore and neighbouring lattice from **6,400 diffraction patterns**, using the original frozen experimental AuPd-trained checkpoint. It retains the original full-field AI/ePIE phase arrays for location and numerical comparison. The default input is an 80 × 80 subset of the 300 × 300 acquisition; the local command does not regenerate the entire parent field.
+This repository reconstructs the WS₂ nanopore and neighbouring lattice from **6,400 diffraction patterns**, using the original frozen experimental AuPd-trained checkpoint. It retains the original full-field AI/ePIE phase arrays for location and numerical comparison. The default input is an 80 × 80 subset of the 300 × 300 acquisition; the local command does not regenerate the entire parent field.
 
-**Status:** locally validated candidate 0.2.0, not publicly released. Public code/data identifiers and code/data/weight licences remain pending. No new licence is granted here. See [licence status](LICENSE_STATUS.md).
+Version 0.2.0 contains the public ROI80 reproduction package. See the [MIT licence](LICENSE) and [data, weights and third-party notices](LICENSE_STATUS.md).
 
 ## Default data and exact location
 

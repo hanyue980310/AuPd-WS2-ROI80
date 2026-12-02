@@ -1,18 +1,18 @@
 {
   "candidate_version": "0.2.0",
   "date": "2026-12-02",
-  "status": "local-author-review-candidate",
+  "status": "public",
   "default_test_scan_shape": [
     80,
     80
   ],
   "default_test_frames": 6400,
-  "code_repository_url": null,
-  "data_record_identifier": null,
-  "code_license": null,
+  "code_repository_url": "https://github.com/hanyue980310/AuPd-WS2-ROI80",
+  "data_record_identifier": "https://github.com/hanyue980310/AuPd-WS2-ROI80/tree/main/data",
+  "code_license": "MIT",
   "data_license": null,
   "weights_license": null,
-  "publicly_released": false,
+  "publicly_released": true,
   "local_roi_reproduction_validated": true,
   "fresh_dependency_installation_validated": true,
   "full_retraining_validated": false,

@@ -12,20 +12,20 @@
     },
     {
       "path": "LICENSE_STATUS.md",
-      "bytes": 1060,
-      "sha256": "70c0a5aaeeaab86f0913c42620886598ac4033ff9e63ed811ad67e8ea56ebe22",
+      "bytes": 776,
+      "sha256": "a825d7abe5aeedb7f37a0c5cf202b7c7b5be870f009af41403bfb8fff6620357",
       "archive_tier": "code_model"
     },
     {
       "path": "README.md",
-      "bytes": 6731,
-      "sha256": "f7f97eede78a432e84f5a40785ae06634cf82e3372014389f8ad7a827a94d52d",
+      "bytes": 6657,
+      "sha256": "584bb0e7eeaa11e01352160d5cdf669088c6e72b6e8038f5d048bd48968e1de3",
       "archive_tier": "code_model"
     },
     {
       "path": "RELEASE_STATUS.json",
-      "bytes": 601,
-      "sha256": "e1a34aac206a095115cc28407c21bd65708a046fad212591e1c0d0ffbbbc728c",
+      "bytes": 681,
+      "sha256": "278e5e52a9b41fe255acc7e62f9144e170d2a1c8fad2c2ed4f382d8b3e060233",
       "archive_tier": "code_model"
     },
     {
@@ -192,8 +192,8 @@
     },
     {
       "path": "docs/verification/README.md",
-      "bytes": 1324,
-      "sha256": "00767f575e7683da4d1038eb66802cf9fbdb2577adf95ed6078a4044cc46691e",
+      "bytes": 1377,
+      "sha256": "e6b9e321b34d42481fad077669d59d35531f784cba442763846070746ae71d1c",
       "archive_tier": "code_model"
     },
     {
