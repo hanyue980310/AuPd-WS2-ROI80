@@ -9,7 +9,7 @@
   "default_test_frames": 6400,
   "code_repository_url": "https://github.com/hanyue980310/AuPd-WS2-ROI80",
   "data_record_identifier": "https://github.com/hanyue980310/AuPd-WS2-ROI80/tree/main/data",
-  "code_license": "MIT",
+  "code_license": "PolyForm-Noncommercial-1.0.0",
   "data_license": null,
   "weights_license": null,
   "publicly_released": true,
